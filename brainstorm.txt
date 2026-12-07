@@ -1,0 +1,16 @@
+criar um programa de janela, compatível com linux e com windows, que ajuda 
+as pessoas na entrevista.
+
+O programa recebe um texto com tudo que a pessoa tiver em mente que aconteceu na carreira dela, com o máximo de detalhes possível. Ela anota tudo isso num input de texto ou arquivo. Gerar um formato padrão auxiliar para o arquivo de resumo de carreira dela, para não ser um arquivo em branco. A ideia é criar um texto fácil para a IA acessar depois e auxiliar ela na hora da entrevista.
+
+O programa deve ter a opção também de receber o nome da empresa, e a partir disso pesquisar na net e gerar um output com um arquivo resumindo tudo que é necessário saber sobre a empresa e possíveis perguntas para fazer ao entrevistador para o cargo que ela vai atuar (separando perguntas para rh e perguntas técnicas). (é importante no programa colocar qual cargo vc está mirando). A ideia desse arquivo é ela ler uma página bem resumida sobre o que a empresa faz e o que ela deve saber de principal sobre, pra ela já conhecer sem precisar pesquisar.
+
+Antes de tudo, a pessoa deve conectar a IA dela no programa, para ter acesso as funcionalidades. Fazer de uma forma que conecta de forma "global" se possível, compatível com vários modelos.
+
+O programa deve ter duas opções de funcionamento, a de entrevista com RH e entrevista técnica, ou mista. Assim, o IA que vai auxiliar ela, vai ter um prompt adequado pra cada contexto. O contexto da IA deve ser o arquivo com o resumo da carreira dela detalhado, o cargo que ela está se candidatando, a pesquisa feita sobre a empresa, qual tipo de entrevista é (rh ou técnica), se a pessoa quer por tópicos o auxílio ou por texto mais detalhado. Deve ser configurado o input e output de audio para a IA ter acesso.
+
+Uma vez que tudo está setado, a pessoa aperta o play para a IA começar a trackear o audio e o rumo da entrevista, e começar o auxílio por texto.
+
+A ideia é ser bem intuitivo e amigável. Para pessoas técnicas e não técnicas conseguirem usar com facilidade.
+
+Tudo open source e disponível no github.
